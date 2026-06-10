@@ -1,0 +1,17 @@
+{
+  "name": "memory-platform",
+  "version": "0.0.1",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev:api": "pnpm --filter @memory/api dev",
+    "build:api": "pnpm --filter @memory/api build",
+    "test:api": "pnpm --filter @memory/api test",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint"
+  }
+}
